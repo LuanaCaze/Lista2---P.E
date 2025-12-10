@@ -1,0 +1,30 @@
+#include <stdio.h>
+
+int somaDiv(int n, int d){
+    if(d == n) return 0;
+    if(d > n) return 0;
+
+    if(n % d == 0){
+        return d + somaDiv(n, d+1);
+    } else {
+        return somaDiv(n, d+1);
+    }
+}
+
+int ehPerfeito(int n){
+    int s = somaDiv(n,1);
+    if(s == n) return 1;
+    return 0;
+}
+
+int main(){
+    int n;
+    printf("Digite um numero:\n");
+    scanf("%d", &n);
+    if(ehPerfeito(n)){
+        printf("Perfeito\n");
+    } else {
+        printf("Nao perfeito\n");
+    }
+    return 0;
+}
