@@ -2,13 +2,13 @@
 
 int inverte(int n, int acumulador) {
     if (n == 0) {
-        return acumulador;  // terminou de inverter
+        return acumulador;  
     }
 
-    int ultimo = n % 10;  // pega o ultimo digito
+    int ultimo = n % 10; 
     acumulador = acumulador * 10 + ultimo;
 
-    return inverte(n / 10, acumulador);  // continua invertendo
+    return inverte(n / 10, acumulador); 
 }
 
 int ehPalindromo(int n) {
